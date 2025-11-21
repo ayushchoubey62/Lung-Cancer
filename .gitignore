@@ -1,0 +1,6 @@
+.ipynb_checkpoints 
+dataset_med.csv
+Detect Lung Cancer using patient diagnosis data.pdf
+lung_cancer_xgb_model.pkl
+processed_features.csv
+target_variable.csv
